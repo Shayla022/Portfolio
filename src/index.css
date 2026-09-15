@@ -1,0 +1,12 @@
+:root {
+  --sans: system-ui, "Segoe UI", Roboto, sans-serif;
+
+  font-family: var(--sans);
+  font-size: 18px;
+  line-height: 1.45;
+  letter-spacing: 0.18px;
+}
+
+#root {
+  text-align: center;
+}

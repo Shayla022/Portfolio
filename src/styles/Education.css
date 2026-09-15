@@ -1,0 +1,43 @@
+.education {
+  padding: 100px 10%;
+  background: #020617;
+  color: white;
+  text-align: center;
+}
+
+.education h2 {
+  font-size: 42px;
+  margin-bottom: 50px;
+}
+
+.education-card {
+  max-width: 700px;
+  margin: auto;
+  background: #1e293b;
+  padding: 40px;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.education-card:hover {
+  transform: translateY(-8px);
+}
+
+.education-card h3 {
+  font-size: 28px;
+  color: #38bdf8;
+}
+
+.education-card h4 {
+  margin: 15px 0;
+}
+
+.education-card span {
+  color: #94a3b8;
+  font-weight: bold;
+}
+
+.education-card p {
+  margin-top: 20px;
+  line-height: 1.7;
+}
