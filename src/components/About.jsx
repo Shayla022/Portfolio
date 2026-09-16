@@ -30,8 +30,13 @@ function About() {
           </p>
 
           <div className="about-buttons">
-            <a href="/resume.pdf" download className="resume-btn">
-              Download Resume
+            <a
+              href="/resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="resume-btn"
+            >
+              View Resume
             </a>
           </div>
 
